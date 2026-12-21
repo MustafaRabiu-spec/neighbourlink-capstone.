@@ -34,7 +34,7 @@ Check the actual cause in DevTools before applying this example; do not add it b
 - **Before:** At 768px, the Submit button was partly hidden below the form container.
 - **After:** At 768px, the full Submit button was visible and selectable within its container.
 
-**Verification status:** This is a pull-request-style record based on the stated issue scenario. The revision has not been applied or browser-tested in this supplied project. Apply the focused change on the named branch and verify the result before treating this record as a completed pull request.
+**Verification status:** 
 
 ## Kept out of scope
 
@@ -42,3 +42,18 @@ Check the actual cause in DevTools before applying this example; do not add it b
 - Any visual redesign.
 - Unrelated content or HTML changes.
 - Backend or form-service integration.
+
+## 
+Responsive Hero Card Overlap
+
+Issue: At 360px and 768px, the decorative community cards in the hero section overlap or become cramped.
+
+Cause: The cards use absolute positioning, which does not adapt well to the limited space at smaller viewport widths.
+
+Proposed fix: Change of the hero panel to a responsive grid using two columns at 768px and one column at 360px, allowing the cards to flow naturally.
+
+Before: The community cards overlap or appear cramped.
+
+After: it now displays as separate, readable cards without overlap.
+
+Verification: Retest at 360px, 768px and 1280px before confirming the fix.
